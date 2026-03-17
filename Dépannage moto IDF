@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dépannage Moto IDF 24/7 – Intervention rapide 24/7</title>
+<meta name="description" content="Dépannage Moto IDF 24/7 – Intervention rapide partout en Île-de-France. Dépannage sur place, remorquage, batterie et panne sèche. Appelez 07 67 65 71 93.">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black;
+  color: white;
+}
+
+/* HEADER */
+header {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid red;
+}
+header h1 {
+  color: red;
+  text-transform: uppercase;
+}
+header p {
+  color: #fff;
+  font-size: 18px;
+}
+
+/* HERO */
+.hero {
+  background: url('https://images.unsplash.com/photo-1518655048521-f130df041f66') center/cover;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero h2 {
+  background: rgba(0,0,0,0.8);
+  padding: 20px;
+  color: red;
+  font-size: 28px;
+  text-align: center;
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  50% { opacity: 0.4; }
+}
+
+/* BOUTON URGENCE */
+.urgence {
+  background: red;
+  text-align: center;
+  padding: 30px;
+}
+.urgence a {
+  display: inline-block;
+  margin: 10px;
+  background: black;
+  color: red;
+  padding: 20px 30px;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px solid white;
+  border-radius: 5px;
+}
+
+/* BOUTONS FLOTTANTS */
+.float-btn {
+  position: fixed;
+  right: 20px;
+  padding: 15px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  z-index: 1000;
+}
+.call {
+  bottom: 80px;
+  background: red;
+}
+.whatsapp {
+  bottom: 20px;
+  background: #25D366;
+}
+
+/* SERVICES */
+.section {
+  padding: 30px;
+  text-align: center;
+}
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.service {
+  background: #111;
+  border: 1px solid red;
+  margin: 10px;
+  padding: 20px;
+  width: 250px;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid red;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🚨 Dépannage Moto IDF 24/7</h1>
+  <p>Intervention rapide partout en Île-de-France 24/7</p>
+</header>
+
+<div class="hero">
+  <h2>⚠️ PANNE MOTO ? INTERVENTION RAPIDE 24/7 EN ÎLE-DE-FRANCE ⚠️</h2>
+</div>
+
+<div class="urgence">
+  <h2>📞 CONTACTEZ-NOUS MAINTENANT</h2>
+  <a href="tel:0767657193">📞 Appeler</a>
+  <a href="https://wa.me/33767657193">💬 WhatsApp</a>
+</div>
+
+<section class="section">
+  <h2>Services d'urgence</h2>
+  <div class="services">
+    <div class="service">
+      <h3>🔧 Dépannage rapide</h3>
+      <p>Sur place en urgence</p>
+    </div>
+    <div class="service">
+      <h3>🚛 Remorquage express</h3>
+      <p>Transport immédiat</p>
+    </div>
+    <div class="service">
+      <h3>🔋 Batterie HS</h3>
+      <p>Remplacement rapide</p>
+    </div>
+    <div class="service">
+      <h3>⛽ Panne sèche</h3>
+      <p>Livraison carburant</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Zone : Île-de-France</p>
+  <p>📞 07 67 65 71 93</p>
+  <p>© 2026 Dépannage Moto IDF 24/7</p>
+</footer>
+
+<!-- BOUTONS FLOTTANTS -->
+<a class="float-btn call" href="tel:0767657193">📞 Appel</a>
+<a class="float-btn whatsapp" href="https://wa.me/33767657193">💬 WhatsApp</a>
+
+</body>
+</html>
